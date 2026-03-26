@@ -1,0 +1,12 @@
+<h2>Login</h2>
+
+<input [(ngModel)]="email" placeholder="Email">
+<input [(ngModel)]="password" type="password" placeholder="Password">
+
+<button (click)="login()">Login</button>
+<a href="http://localhost:8080/oauth2/authorization/google">
+  Login con Google
+</a>
+<a href="http://localhost:8080/oauth2/authorization/github">
+  Login con GitHub
+</a>
